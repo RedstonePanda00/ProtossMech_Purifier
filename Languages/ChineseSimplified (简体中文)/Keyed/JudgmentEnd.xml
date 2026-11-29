@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PM.Slash.Move.JudgmentEnd>裂空审判·极</PM.Slash.Move.JudgmentEnd>
+  <PM.Slash.JudgmentConsume>刃色献祭：红 → 黄 → 白</PM.Slash.JudgmentConsume>
+  <PM.Slash.JudgmentCuts>裂空审判·极：切开空间</PM.Slash.JudgmentCuts>
+  <PM.Slash.JudgmentShatter>空间崩落</PM.Slash.JudgmentShatter>
+  <PM.Slash.JudgmentCost>已消耗 {0}/3 层</PM.Slash.JudgmentCost>
+  <PM.Slash.JudgmentArming>裂空审判·极 准备 {0}%</PM.Slash.JudgmentArming>
+  <PM.Slash.JudgmentDesc>红刃时长按气刃：消耗全部刃色发动裂空审判·极，对渊影所在地图的全部敌对目标造成伤害。开始献祭后松键仍会自动完成。</PM.Slash.JudgmentDesc>
+</LanguageData>

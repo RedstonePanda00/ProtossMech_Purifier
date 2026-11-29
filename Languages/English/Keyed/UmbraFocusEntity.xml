@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PM.Focus.Exit>Exit</PM.Focus.Exit>
+  <PM.Focus.CurrentMove>CURRENT ACTION</PM.Focus.CurrentMove>
+  <PM.Focus.NoFollowup>Wait for the next opening</PM.Focus.NoFollowup>
+  <PM.Focus.Hold>Hold {0}</PM.Focus.Hold>
+  <PM.Focus.Release>Release {0}</PM.Focus.Release>
+  <PM.Focus.Health>Health</PM.Focus.Health>
+  <PM.Focus.Shield>Shield</PM.Focus.Shield>
+  <PM.Focus.Sharpness>Sharpness</PM.Focus.Sharpness>
+  <PM.Focus.Cooldown>Focus combat is recovering: {0} remaining.</PM.Focus.Cooldown>
+  <PM.Focus.Recover>Return {0} to a chosen position</PM.Focus.Recover>
+  <PM.Focus.RecoveryBlocked>{0}: original pawn unavailable</PM.Focus.RecoveryBlocked>
+  <PM.Focus.ReturnUnavailable>Cannot return there. Choose a clear position on the current map.</PM.Focus.ReturnUnavailable>
+</LanguageData>

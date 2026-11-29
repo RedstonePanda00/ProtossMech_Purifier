@@ -29,6 +29,14 @@
   </JobDef>
 
   <JobDef>
+    <defName>PM_RepairFromHyperspaceStorage</defName>
+    <driverClass>ProtossMech.JobDriver_RepairFromHyperspaceStorage</driverClass>
+    <reportString>replacing broken components in TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    <suspendable>false</suspendable>
+  </JobDef>
+
+  <JobDef>
     <defName>PM_ReloadFromHyperspaceStorage</defName>
     <driverClass>ProtossMech.JobDriver_ReloadFromHyperspaceStorage</driverClass>
     <reportString>reloading TargetB from hyperspace storage.</reportString>

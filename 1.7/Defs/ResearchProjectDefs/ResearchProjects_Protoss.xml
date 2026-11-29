@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- Legacy defNames are retained for saved research and the unchanged Khalai scenario. -->
     <ResearchProjectDef>
         <defName>PM_Fundamentals</defName>
         <label>Deciphered: Cybernetics</label>

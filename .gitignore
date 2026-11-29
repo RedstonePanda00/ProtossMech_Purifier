@@ -1,8 +1,12 @@
-.agents/
-Source/
-ArtSource/**/*.log
+# Local development and maintenance
+/.agents/
+/.work/
+/AGENTS.md
+/Source/
 
-# Local migration build and test outputs
-artifacts/
-Docs/Compatibility/*.log
-1.7/**/Assemblies/*.pdb
+# Build output
+/artifacts/
+/bin/
+/obj/
+/1.[67]/**/Assemblies/*.pdb
+/1.6/AssetBundles/**/*.manifest

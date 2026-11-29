@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-  <!-- Cut injuries and propagation, without vanilla or CE armor mitigation. -->
+  <!-- Cut injury propagation; bypass armor and IncomingDamageFactor. -->
   <DamageDef ParentName="CutBase">
     <defName>PM_UmbraSlash</defName>
     <armorCategory IsNull="True" />
+    <externalViolence>false</externalViolence>
+    <externalViolenceForMechanoids>false</externalViolenceForMechanoids>
   </DamageDef>
 </Defs>

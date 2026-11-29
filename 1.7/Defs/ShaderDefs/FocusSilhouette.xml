@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Bit 5 is separate from the vanilla map masks. Finish after depth-writing
+       overlays (including Fatalis at 4100), once their final depths are available. -->
+  <ShaderDef Name="PM17_FocusSilhouettePass" Abstract="True">
+    <shaderProgram>
+      <vertexShaderFileName>Transparent.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>PM17_FocusSilhouette.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>false</depthWrite>
+      <colorWrite>false</colorWrite>
+      <cullMode>None</cullMode>
+      <stencilEnabled>true</stencilEnabled>
+      <stencilRef>32</stencilRef>
+      <stencilReadMask>32</stencilReadMask>
+      <stencilWriteMask>32</stencilWriteMask>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderDef ParentName="PM17_FocusSilhouettePass">
+    <defName>PM17_FocusSilhouetteHidden</defName>
+    <shaderProgram>
+      <stencilDepthFailOp>Replace</stencilDepthFailOp>
+      <renderQueue>4900</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderDef ParentName="PM17_FocusSilhouettePass">
+    <defName>PM17_FocusSilhouetteVisible</defName>
+    <shaderProgram>
+      <stencilPassOp>Zero</stencilPassOp>
+      <depthBiasConstantFactor>1</depthBiasConstantFactor>
+      <renderQueue>4901</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderDef ParentName="PM17_FocusSilhouettePass">
+    <defName>PM17_FocusSilhouetteComposite</defName>
+    <shaderProgram>
+      <colorWrite>true</colorWrite>
+      <depthTest>false</depthTest>
+      <stencilCompare>Equal</stencilCompare>
+      <stencilPassOp>Zero</stencilPassOp>
+      <blendMode>Alpha</blendMode>
+      <renderQueue>4902</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+</Defs>

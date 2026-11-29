@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkGiverDef>
+    <defName>PM_ProbeMechRepair</defName>
+    <label>repair mech</label>
+    <giverClass>ProtossMech.WorkGiver_ProbeMechRepair</giverClass>
+    <workType>Smithing</workType>
+    <verb>repair</verb>
+    <gerund>repairing</gerund>
+    <priorityInType>199</priorityInType>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+    <canBeDoneWhileDrafted>true</canBeDoneWhileDrafted>
+  </WorkGiverDef>
+  <JobDef>
+    <defName>PM_ProbeSelfRepair</defName>
+    <driverClass>ProtossMech.JobDriver_ProbeSelfRepair</driverClass>
+    <reportString>repairing self.</reportString>
+  </JobDef>
+</Defs>

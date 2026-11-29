@@ -3,7 +3,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>PM_Scrambler</defName>
     <label>scrambler</label>
-    <description>A powered wide-area interference array. It stops hostile turrets and prevents nearby enemies from using their innate and equipment abilities, including psycasts and genetic abilities. Ordinary weapon attacks remain possible. The field passes through walls and shuts down when power is lost.</description>
+    <description>A standard-issue scrambler used by the Star Devourers. Gazing at it brings a sense of calm.\nThe scrambler suppresses anomalous phenomena within its range, stabilizing local reality.</description>
     <thingClass>ProtossMech.Building_Scrambler</thingClass>
     <tickerType>Normal</tickerType>
     <drawerType>MapMeshAndRealTime</drawerType>
@@ -34,7 +34,13 @@
     </statBases>
     <comps>
       <li Class="ProtossMech.CompProperties_ProtossBuilding"/>
-      <li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>6000</basePowerConsumption></li>
+      <li Class="CompProperties_Refuelable">
+        <fuelFilter><thingDefs><li>PM_Solarite</li></thingDefs></fuelFilter>
+        <fuelCapacity>20</fuelCapacity>
+        <fuelConsumptionRate>2</fuelConsumptionRate>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <showFuelGizmo>true</showFuelGizmo>
+      </li>
       <li Class="CompProperties_Flickable"/>
       <li Class="CompProperties_Breakdownable"/>
       <li Class="ProtossMech.CompProperties_ProtossMechShield">

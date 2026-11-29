@@ -13,4 +13,9 @@
   <PM_Apex_ArrivedText>The force tracked by APEX has reached your colony. {0} has {1} surviving raiders.</PM_Apex_ArrivedText>
   <PM_Apex_DefeatedLabel>Raiding party intercepted</PM_Apex_DefeatedLabel>
   <PM_Apex_DefeatedText>The raiding party from {0} has been defeated or driven off. This force will no longer attack your colony.</PM_Apex_DefeatedText>
+  <PM_Apex_DropDetectedLabel>APEX: incoming hostile transport pods</PM_Apex_DropDetectedLabel>
+  <PM_Apex_DropDetectedText>An APEX UAV has detected transport pods from {0}, carrying {1} raiders toward your colony.\n\nEstimated arrival: {2}.\n\nThe pods are visible on the world map and travel at normal transport-pod speed.</PM_Apex_DropDetectedText>
+  <PM_Apex_DropArrivedText>The transport pods tracked by APEX have reached your colony. {0} is dropping {1} surviving raiders.</PM_Apex_DropArrivedText>
+  <PM_Apex_ClusterDetectedLabel>APEX: incoming mech cluster</PM_Apex_ClusterDetectedLabel>
+  <PM_Apex_ClusterDetectedText>{0} is dropping a mech cluster on your colony. Estimated arrival: {1}.</PM_Apex_ClusterDetectedText>
 </LanguageData>

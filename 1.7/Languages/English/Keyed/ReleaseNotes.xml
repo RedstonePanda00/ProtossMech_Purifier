@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PM_ReleaseNotes_Title>Protoss Mech: WildHunt — {0}</PM_ReleaseNotes_Title>
+  <PM_ReleaseNotes_Body>• In Focus Mode, any part of Umbra or her katana hidden behind a foreground model now appears as a gray silhouette.\n• Fixed a hyperspace storage cabinet bug that caused an error when unloading a shuttle.</PM_ReleaseNotes_Body>
+</LanguageData>

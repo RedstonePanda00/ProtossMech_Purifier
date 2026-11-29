@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
+  <PM_HyperspaceStorage_TradeStockChanged>可交易库存已变化，清单已刷新。请重新确认交易数量。</PM_HyperspaceStorage_TradeStockChanged>
 
   <PM_HyperspaceStorage_EmptyInspect>尚未指定。请选择一堆物品来设定存储类型。</PM_HyperspaceStorage_EmptyInspect>
   <PM_HyperspaceStorage_StoredInspect>已存储：{0} x{1} / {2}\n已用堆数：{3} / {4}</PM_HyperspaceStorage_StoredInspect>
@@ -28,4 +29,5 @@
   <PM_HyperspaceStorage_CancelAssignment>取消指定</PM_HyperspaceStorage_CancelAssignment>
   <PM_HyperspaceStorage_CancelAssignmentDesc>在第一件物品存入之前，清除当前选择的物资类型。</PM_HyperspaceStorage_CancelAssignmentDesc>
 
+  <PM_HyperspaceStorage_CargoUnavailable>无法为这份订单从超空间存储柜弹出足够的{0}。请检查库存和柜子附近的空地。</PM_HyperspaceStorage_CargoUnavailable>
 </LanguageData>

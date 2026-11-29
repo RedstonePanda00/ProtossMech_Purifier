@@ -71,9 +71,16 @@
   <PM.Slash.ExitFocus>退出集中模式</PM.Slash.ExitFocus>
   <PM.Slash.FocusDesc>手动控制斩形态，镜头跟随渊影，方向键移动并改变朝向。组合键需要同时按下。退出键或 Esc 切回曲刃并恢复原武器。</PM.Slash.FocusDesc>
   <PM.Slash.Move.Roll>翻滚</PM.Slash.Move.Roll>
+  <PM.Slash.Move.Blink>瞬步</PM.Slash.Move.Blink>
   <PM.Slash.Move.SpiritCharge>蓄力气刃斩</PM.Slash.Move.SpiritCharge>
   <PM.Slash.FadeSlash>袈裟斩</PM.Slash.FadeSlash>
   <PM.Slash.FadeSlashDesc>挥刀斜斩并后撤，随后气刃输入可派生强力气刃斩，再接气刃Ⅲ。</PM.Slash.FadeSlashDesc>
   <PM.Slash.Move.FadeSlash>袈裟斩</PM.Slash.Move.FadeSlash>
   <PM.Slash.Move.SpiritStepSlash>强力气刃斩</PM.Slash.Move.SpiritStepSlash>
+  <PM.Slash.Move.JudgmentCut>裂空审判</PM.Slash.Move.JudgmentCut>
+  <PM.Slash.Move.DevastationSlash>破灭斩击</PM.Slash.Move.DevastationSlash>
+  <PM.Slash.Move.DevastationThrust>破灭突刺</PM.Slash.Move.DevastationThrust>
+  <PM.Slash.Devastation>破灭模式</PM.Slash.Devastation>
+  <PM.Slash.InstantJudgmentDesc>收刀后剑柄闪烁白色星芒时按斩击键，瞬发裂空审判攻击最近敌人，近身目标同样可以锁定。跟随较小星芒最多连续派生三次；赤刃自动连续三轮，每轮最多锁定三名不同敌人。命中刷新与居合拔刀斩相同的练气缓慢恢复。</PM.Slash.InstantJudgmentDesc>
+  <PM.Slash.DevastationDesc>常态拔刀且练气有余量时，长按斩击键进入破灭模式。斩击键每0.36秒发动一次大范围斩击，气刃键改为朝目标方向的长距离突刺。练气消耗略快于居合拔刀斩的恢复速度，赤刃免练气消耗；收刀、纳刀或练气耗尽时退出。</PM.Slash.DevastationDesc>
 </LanguageData>

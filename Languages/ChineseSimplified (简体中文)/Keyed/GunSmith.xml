@@ -69,6 +69,7 @@
   <PM_GunSmith_UB_HE_Desc>向 {0} 格内的目标发射一枚破片手雷。</PM_GunSmith_UB_HE_Desc>
   <PM_GunSmith_UB_Shotgun_Command>发射集束霰弹</PM_GunSmith_UB_Shotgun_Command>
   <PM_GunSmith_UB_Shotgun_Desc>在 {0} 格内选择射击方向，向高亮锥形范围发射十二枚投射物。投射物采用正常的碰撞与命中逻辑。</PM_GunSmith_UB_Shotgun_Desc>
+  <PM_GunSmith_UB_Shotgun_ConeDesc>在 {0} 格内选择射击方向。扇形范围内的敌人立即受到一次伤害，敌方建筑每覆盖一格受到一次伤害。</PM_GunSmith_UB_Shotgun_ConeDesc>
   <PM_GunSmith_UB_Laser_Command>启动激光炮（热量 {0}%）</PM_GunSmith_UB_Laser_Command>
   <PM_GunSmith_UB_Laser_Desc>持续灼烧 {0} 格内的敌对单位。射击时热量逐渐上升，停止后逐渐下降；达到 100% 时会向最后目标发射一枚帝王业火炮弹，并锁定系统直到热量完全归零。</PM_GunSmith_UB_Laser_Desc>
   <PM_GunSmith_UB_Laser_Stop>停止激光炮（热量 {0}%）</PM_GunSmith_UB_Laser_Stop>

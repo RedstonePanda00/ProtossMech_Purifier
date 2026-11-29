@@ -31,7 +31,7 @@
     </comps>
   </ThingDef>
   <PawnKindDef ParentName="ProtossMechanoidKind">
-    <defName>PM_DeadeyeDrone</defName><label>Deadeye drone</label><race>PM_DeadeyeDrone</race><combatPower>100</combatPower>
+    <defName>PM_DeadeyeDrone</defName><label>Deadeye drone</label><race>PM_DeadeyeDrone</race>
     <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Mechanoid/Deadeye/Deadeye</texPath><shaderType>Cutout</shaderType><drawSize>1.25</drawSize></bodyGraphicData></li></lifeStages>
   </PawnKindDef>
 </Defs>

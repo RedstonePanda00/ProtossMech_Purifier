@@ -20,7 +20,7 @@
   <ProtossMech.Settings.Focus.Slash>斩击</ProtossMech.Settings.Focus.Slash>
   <ProtossMech.Settings.Focus.Thrust>突刺／上撩</ProtossMech.Settings.Focus.Thrust>
   <ProtossMech.Settings.Focus.Spirit>气刃</ProtossMech.Settings.Focus.Spirit>
-  <ProtossMech.Settings.Focus.Evade>回避／翻滚</ProtossMech.Settings.Focus.Evade>
+  <ProtossMech.Settings.Focus.Evade>回避／翻滚／赤刃瞬步</ProtossMech.Settings.Focus.Evade>
   <ProtossMech.Settings.Focus.Exit>退出集中模式</ProtossMech.Settings.Focus.Exit>
   <ProtossMech.Settings.Focus.Foresight>看破</ProtossMech.Settings.Focus.Foresight>
   <ProtossMech.Settings.Focus.SpiritThrust>气刃突刺</ProtossMech.Settings.Focus.SpiritThrust>
@@ -28,8 +28,8 @@
   <ProtossMech.Settings.Focus.ChargedSheathe>长按 {0} 进行蓄力气刃斩，蓄满松开后发动大回旋；蓄力中按 {1} 直接进入光芒纳刀。也可组合按下 {0} + {1}，保持 {0} 1 秒进入。光芒纳刀可松键保持，再次按下 {0} 发动相杀斩[一闪]。</ProtossMech.Settings.Focus.ChargedSheathe>
   <ProtossMech.Settings.Focus.ComboRule>两键在 0.15 秒输入窗口内按下且有重叠保持，即触发组合招式；第一个键会暂缓执行，超时或提前松开才执行单键动作。长期按住一个键再按另一键不算组合。</ProtossMech.Settings.Focus.ComboRule>
   <ProtossMech.Settings.Focus.Reset>恢复默认键位</ProtossMech.Settings.Focus.Reset>
-  <ProtossMech.Settings.Focus.Capture>按下要使用的键盘按键，或在此窗口空白处按鼠标键。Esc 取消。</ProtossMech.Settings.Focus.Capture>
-  <ProtossMech.Settings.Focus.CaptureExit>按下要使用的键盘按键，或在此窗口空白处按鼠标键。Esc 可绑定为退出键；点击下方按钮取消。</ProtossMech.Settings.Focus.CaptureExit>
+  <ProtossMech.Settings.Focus.Capture>按下要使用的键盘按键或鼠标侧键；鼠标左键、右键和中键请在此窗口空白处按下。Esc 取消。</ProtossMech.Settings.Focus.Capture>
+  <ProtossMech.Settings.Focus.CaptureExit>按下要使用的键盘按键或鼠标侧键；鼠标左键、右键和中键请在此窗口空白处按下。Esc 可绑定为退出键；点击下方按钮取消。</ProtossMech.Settings.Focus.CaptureExit>
   <ProtossMech.Settings.Focus.Conflict>这个按键已用于“{0}”，请换一个按键。</ProtossMech.Settings.Focus.Conflict>
   <ProtossMech.Settings.Focus.InvalidKey>请选择有效的键盘或鼠标按键；Esc 仅用于退出。</ProtossMech.Settings.Focus.InvalidKey>
   <ProtossMech.Settings.Focus.Mouse0>鼠标左键</ProtossMech.Settings.Focus.Mouse0>

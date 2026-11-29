@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PM.Combo.Slot>Combo slot {0}</PM.Combo.Slot>
-  <PM.Combo.GizmoDesc>Left-click to target and execute one combo. Right-click to configure. Continue at the last position if the target dies; stop if a move's requirements fail. Left-click an empty slot to configure it.</PM.Combo.GizmoDesc>
+  <PM.Combo.GizmoDesc>Left-click to target and execute. Right-click to configure moves and looping. Single runs continue at a dead target's last position; loops and Judgment Cut stop when their target is lost. Stop if requirements fail. Left-click an empty slot to configure.</PM.Combo.GizmoDesc>
+  <PM.Combo.Judgment>Perfect Judgment Cut</PM.Combo.Judgment>
+  <PM.Combo.Evade>Roll / blink</PM.Combo.Evade>
+  <PM.Combo.Loop>Loop (stop on target loss or new orders)</PM.Combo.Loop>
+  <PM.Combo.LoopHint>A Judgment Cut opener sheathes automatically. Each step performs one Judgment Cut; adding it in red inserts three independent steps. Configure Judgment Cut × 3 → roll/blink and enable looping to repeat. Each group is limited to three; evasion resets it and opens a fresh glint window. Evasion moves toward the target.</PM.Combo.LoopHint>
+  <PM.Combo.InvalidLoop>The final move cannot connect to the next cycle. Add roll/blink to reset Judgment Cut's three-cut limit; also check changes in blade grade and spirit.</PM.Combo.InvalidLoop>
   <PM.Combo.CounterIai>Iai Spirit Slash (wait for counter)</PM.Combo.CounterIai>
   <PM.Combo.ReleaseRadiant>Release Radiant Sheathe → full finisher</PM.Combo.ReleaseRadiant>
   <PM.Combo.Empty>Configure this combo slot first.</PM.Combo.Empty>

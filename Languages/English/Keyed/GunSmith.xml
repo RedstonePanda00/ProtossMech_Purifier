@@ -69,6 +69,7 @@
   <PM_GunSmith_UB_HE_Desc>Launch one fragmentation grenade at a target within {0} cells.</PM_GunSmith_UB_HE_Desc>
   <PM_GunSmith_UB_Shotgun_Command>Fire cluster shotgun</PM_GunSmith_UB_Shotgun_Command>
   <PM_GunSmith_UB_Shotgun_Desc>Choose a firing direction within {0} cells and release twelve projectiles through the highlighted cone. Projectiles use normal collision and impact behavior.</PM_GunSmith_UB_Shotgun_Desc>
+  <PM_GunSmith_UB_Shotgun_ConeDesc>Aim within {0} cells. Each enemy in the cone is hit immediately. Hostile buildings take one hit per covered cell.</PM_GunSmith_UB_Shotgun_ConeDesc>
   <PM_GunSmith_UB_Laser_Command>Fire laser cannon ({0}% heat)</PM_GunSmith_UB_Laser_Command>
   <PM_GunSmith_UB_Laser_Desc>Continuously burn a hostile pawn within {0} cells. Heat rises while firing and falls after stopping. Reaching 100% fires a hellsphere shot and locks the system until heat returns to zero.</PM_GunSmith_UB_Laser_Desc>
   <PM_GunSmith_UB_Laser_Stop>Stop laser cannon ({0}% heat)</PM_GunSmith_UB_Laser_Stop>

@@ -350,4 +350,12 @@
         </comps>
     </HediffDef>
 
+    <HediffDef>
+        <defName>PM_SupportFieldProtection</defName>
+        <label>support field protection</label>
+        <description>A friendly shield dome halves incoming damage.</description>
+        <hediffClass>ProtossMech.Hediff_SupportFieldProtection</hediffClass>
+        <isBad>false</isBad>
+        <stages><li><statFactors><IncomingDamageFactor>0.5</IncomingDamageFactor></statFactors></li></stages>
+    </HediffDef>
 </Defs>

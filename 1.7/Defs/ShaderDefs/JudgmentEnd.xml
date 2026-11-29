@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ShaderDef>
+    <defName>PM17_JudgmentScreen</defName>
+    <shaderProgram>
+      <vertexShaderFileName>PM17_Judgment.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>PM17_JudgmentScreen.frag.glsl</fragmentShaderFileName>
+      <flipTextureST>false</flipTextureST>
+      <transparent>false</transparent><depthTest>false</depthTest><depthWrite>false</depthWrite><cullMode>None</cullMode>
+      <renderQueue>5000</renderQueue><blendMode>Custom</blendMode>
+      <blendSrcFactor>One</blendSrcFactor><blendDstFactor>Zero</blendDstFactor>
+      <sceneGrab><name>_PMJudgmentScene</name><queue>5000</queue></sceneGrab>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderDef>
+    <defName>PM17_JudgmentGlass</defName>
+    <shaderProgram>
+      <vertexShaderFileName>PM17_Judgment.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>PM17_JudgmentGlass.frag.glsl</fragmentShaderFileName>
+      <flipTextureST>false</flipTextureST>
+      <transparent>false</transparent><depthTest>false</depthTest><depthWrite>false</depthWrite><cullMode>None</cullMode>
+      <renderQueue>5002</renderQueue><blendMode>Custom</blendMode>
+      <blendSrcFactor>One</blendSrcFactor><blendDstFactor>Zero</blendDstFactor>
+      <sceneGrab><name>_PMJudgmentScene</name><queue>5000</queue></sceneGrab>
+    </shaderProgram>
+  </ShaderDef>
+</Defs>

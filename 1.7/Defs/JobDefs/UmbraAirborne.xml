@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <JobDef>
+    <defName>PM_UmbraAirborne</defName>
+    <driverClass>ProtossMech.Slash.JobDriver_UmbraAirborne</driverClass>
+    <reportString>airborne.</reportString>
+    <playerInterruptible>false</playerInterruptible>
+    <casualInterruptible>false</casualInterruptible>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+    <sleepCanInterrupt>false</sleepCanInterrupt>
+    <suspendable>false</suspendable>
+    <isCrawlingIfDowned>false</isCrawlingIfDowned>
+  </JobDef>
+</Defs>

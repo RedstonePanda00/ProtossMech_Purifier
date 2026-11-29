@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef>
+    <defName>PM_UmbraCombatProxy</defName>
+    <label>Umbra</label>
+    <thingClass>ProtossMech.Slash.UmbraCombatProxy</thingClass>
+    <category>Building</category>
+    <selectable>false</selectable>
+    <useHitPoints>false</useHitPoints>
+    <destroyable>true</destroyable>
+    <drawerType>None</drawerType>
+    <tickerType>Never</tickerType>
+    <passability>Standable</passability>
+    <fillPercent>0.15</fillPercent>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <statBases><Flammability>0</Flammability><MarketValue>0</MarketValue></statBases>
+    <building><isEdifice>false</isEdifice><claimable>false</claimable><deconstructible>false</deconstructible></building>
+  </ThingDef>
+</Defs>

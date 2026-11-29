@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>PM_UmbraFlashSpark</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.04</solidTime>
+    <fadeOutTime>0.24</fadeOutTime>
+    <speedPerTime>-7</speedPerTime>
+    <acceleration>(0, 0, -5)</acceleration>
+    <rotateTowardsMoveDirection>true</rotateTowardsMoveDirection>
+    <graphicData>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <texPath>Things/Mote/RitualEffects/BlurrySpark</texPath>
+    </graphicData>
+  </FleckDef>
+</Defs>

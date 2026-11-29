@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>PM_UnderbarrelShotgunTracer</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <collide>false</collide>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.34</solidTime>
+    <fadeOutTime>0</fadeOutTime>
+    <graphicData>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+    </graphicData>
+  </FleckDef>
 
   <ThingDef ParentName="BaseBullet">
     <defName>PM_Projectile_Common_UB_HE</defName>

@@ -73,6 +73,7 @@
     </tools>
 
     <comps>
+      <li Class="RsPandaLibrary.CompProperties_EquippableMechanoid" />
       <li Class="ProtossMech.CompProperties_ProtossMechShield">
         <energyMax>20</energyMax>
         <energyGainPerTick>0.25</energyGainPerTick>

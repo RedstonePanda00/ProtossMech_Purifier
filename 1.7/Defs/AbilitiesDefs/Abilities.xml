@@ -22,7 +22,7 @@
         <defName>PM_GuardianShield</defName>
         <abilityClass>ProtossMech.Ability_SupportEnergy</abilityClass>
         <label>Guardian Shield</label>
-        <description>Spend 40% energy to project a field for 15 seconds. Incoming hostile projectiles retain 25% speed and deal 50% damage; after 1 second inside the field they fall and are destroyed.</description>
+        <description>Spend 40% energy to project a field for 15 seconds. Allies inside take 50% less damage. Incoming hostile projectiles slow to 25% speed and fall after one second in the field.</description>
         <iconPath>Gizmo/Sentry/GuardianShield</iconPath>
         <cooldownTicksRange>300</cooldownTicksRange>
         <hostile>false</hostile>
@@ -50,7 +50,7 @@
         <defName>PM_PhaseMode</defName>
         <abilityClass>ProtossMech.Ability_SupportEnergy</abilityClass>
         <label>Phase mode</label>
-        <description>Enter phase mode to project a larger shield dome and automatically use Chrono Beam. Incoming hostile projectiles retain 25% speed and deal 50% damage; after 1 second inside the field they fall and are destroyed. Requires remaining energy. Cannot move while phased.</description>
+        <description>Enter phase mode to project a larger shield dome and automatically use Chrono Beam. Allies inside take 50% less damage. Incoming hostile projectiles slow to 25% speed and fall after one second in the field. Requires remaining energy. Cannot move while phased.</description>
         <iconPath>Gizmo/Energizer/PhaseMode</iconPath>
         <cooldownTicksRange>60</cooldownTicksRange>
         <hostile>false</hostile>

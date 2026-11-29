@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ShaderDef>
+    <defName>PM17N_UmbraRadiantBlade</defName>
+    <shaderProgram>
+      <vertexShaderFileName>PM17N_UmbraRadiantBlade.vert.glsl</vertexShaderFileName>
+      <fragmentShaderFileName>PM17N_UmbraRadiantBlade.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthTest>true</depthTest>
+      <depthWrite>false</depthWrite>
+      <cullMode>Back</cullMode>
+      <renderQueue>3010</renderQueue>
+      <blendMode>Custom</blendMode>
+      <blendSrcFactor>One</blendSrcFactor>
+      <blendDstFactor>OneMinusSrcAlpha</blendDstFactor>
+    </shaderProgram>
+  </ShaderDef>
+</Defs>

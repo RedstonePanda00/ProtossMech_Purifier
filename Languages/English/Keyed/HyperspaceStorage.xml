@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
+  <PM_HyperspaceStorage_TradeStockChanged>Available stock changed. Review the refreshed list and confirm the trade again.</PM_HyperspaceStorage_TradeStockChanged>
 
   <PM_HyperspaceStorage_EmptyInspect>Unassigned. Select an item stack to set the stored resource.</PM_HyperspaceStorage_EmptyInspect>
   <PM_HyperspaceStorage_StoredInspect>Stored: {0} x{1} / {2}\nStacks used: {3} / {4}</PM_HyperspaceStorage_StoredInspect>
@@ -28,4 +29,5 @@
   <PM_HyperspaceStorage_CancelAssignment>Cancel assignment</PM_HyperspaceStorage_CancelAssignment>
   <PM_HyperspaceStorage_CancelAssignmentDesc>Clear the selected resource before the first item is deposited.</PM_HyperspaceStorage_CancelAssignmentDesc>
 
+  <PM_HyperspaceStorage_CargoUnavailable>Could not unload enough {0} from hyperspace storage for this order. Check the stock and clear space beside the cabinets.</PM_HyperspaceStorage_CargoUnavailable>
 </LanguageData>

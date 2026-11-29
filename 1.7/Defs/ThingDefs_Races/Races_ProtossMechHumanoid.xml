@@ -305,7 +305,7 @@
         <releaseSparkSpeed>1</releaseSparkSpeed>
         <chargeSparkCount>96</chargeSparkCount>
         <offsetSparkCount>180</offsetSparkCount>
-        <offsetSparkLengthScale>1.65</offsetSparkLengthScale>
+        <offsetSparkLengthScale>9.4</offsetSparkLengthScale>
         <offsetSparkHalfWidth>0.22</offsetSparkHalfWidth>
         <spiritChargeDuration>3</spiritChargeDuration>
         <spiritChargeMoveMultiplier>0.5</spiritChargeMoveMultiplier>
@@ -313,6 +313,7 @@
           <focusTurnSpeed>720</focusTurnSpeed>
           <focusRollDistance>2</focusRollDistance>
           <focusRollDuration>0.4</focusRollDuration>
+          <focusBlinkDuration>0.13333334</focusBlinkDuration>
           <focusRollInvulnerability>0.1</focusRollInvulnerability>
           <focusOffsetGpWindow>0.2</focusOffsetGpWindow>
           <focusPeerlessLimit>24</focusPeerlessLimit>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PM.Slash.Move.JudgmentEnd>Judgment Cut End</PM.Slash.Move.JudgmentEnd>
+  <PM.Slash.JudgmentConsume>Blade sacrifice: Red → Yellow → White</PM.Slash.JudgmentConsume>
+  <PM.Slash.JudgmentCuts>Judgment Cut End: severing space</PM.Slash.JudgmentCuts>
+  <PM.Slash.JudgmentShatter>Shattering space</PM.Slash.JudgmentShatter>
+  <PM.Slash.JudgmentCost>Consumed {0}/3 grades</PM.Slash.JudgmentCost>
+  <PM.Slash.JudgmentArming>Judgment Cut End readying {0}%</PM.Slash.JudgmentArming>
+  <PM.Slash.JudgmentDesc>Hold Spirit at Red to sacrifice every blade grade and perform Judgment Cut End, damaging all hostile targets on Umbra's map. Releasing after commitment does not cancel it.</PM.Slash.JudgmentDesc>
+</LanguageData>

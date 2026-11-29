@@ -20,7 +20,7 @@
   <ProtossMech.Settings.Focus.Slash>Slash</ProtossMech.Settings.Focus.Slash>
   <ProtossMech.Settings.Focus.Thrust>Thrust / Rising slash</ProtossMech.Settings.Focus.Thrust>
   <ProtossMech.Settings.Focus.Spirit>Spirit attack</ProtossMech.Settings.Focus.Spirit>
-  <ProtossMech.Settings.Focus.Evade>Evade / Roll</ProtossMech.Settings.Focus.Evade>
+  <ProtossMech.Settings.Focus.Evade>Evade / Roll / Red-blade Blink</ProtossMech.Settings.Focus.Evade>
   <ProtossMech.Settings.Focus.Exit>Exit focus mode</ProtossMech.Settings.Focus.Exit>
   <ProtossMech.Settings.Focus.Foresight>Foresight slash</ProtossMech.Settings.Focus.Foresight>
   <ProtossMech.Settings.Focus.SpiritThrust>Spirit thrust</ProtossMech.Settings.Focus.SpiritThrust>
@@ -28,8 +28,8 @@
   <ProtossMech.Settings.Focus.ChargedSheathe>Hold {0} for Spirit Charge; release at full charge for Spirit Roundslash. Press {1} during the charge to enter Radiant Sheathe. Alternatively, chord {0} + {1} and hold {0} for 1 second. Radiant Sheathe stays latched when keys are released; press {0} again for Offset Slash [Flash].</ProtossMech.Settings.Focus.ChargedSheathe>
   <ProtossMech.Settings.Focus.ComboRule>Press two keys within the 0.15-second input window while the first remains held to perform a combo. The first action waits until the window expires or the key is released. Holding one key for longer does not form a combo.</ProtossMech.Settings.Focus.ComboRule>
   <ProtossMech.Settings.Focus.Reset>Reset bindings</ProtossMech.Settings.Focus.Reset>
-  <ProtossMech.Settings.Focus.Capture>Press a keyboard key, or a mouse button over the empty area of this window. Esc cancels.</ProtossMech.Settings.Focus.Capture>
-  <ProtossMech.Settings.Focus.CaptureExit>Press a keyboard key, or a mouse button over the empty area of this window. Esc can be assigned here; use the button below to cancel.</ProtossMech.Settings.Focus.CaptureExit>
+  <ProtossMech.Settings.Focus.Capture>Press a keyboard key or a mouse side button. For left, right, or middle mouse, click the empty area of this window. Esc cancels.</ProtossMech.Settings.Focus.Capture>
+  <ProtossMech.Settings.Focus.CaptureExit>Press a keyboard key or a mouse side button. For left, right, or middle mouse, click the empty area of this window. Esc can be assigned here; use the button below to cancel.</ProtossMech.Settings.Focus.CaptureExit>
   <ProtossMech.Settings.Focus.Conflict>This key is already assigned to {0}. Choose a different key.</ProtossMech.Settings.Focus.Conflict>
   <ProtossMech.Settings.Focus.InvalidKey>Choose a valid keyboard or mouse button. Esc is reserved for exiting.</ProtossMech.Settings.Focus.InvalidKey>
   <ProtossMech.Settings.Focus.Mouse0>Left mouse</ProtossMech.Settings.Focus.Mouse0>

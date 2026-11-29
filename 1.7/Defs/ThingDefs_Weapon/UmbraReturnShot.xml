@@ -1,0 +1,12 @@
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>PM_UmbraReturnShot</defName>
+    <label>reflected shot</label>
+    <thingClass>ProtossMech.Projectile_UmbraReturn</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile><damageDef>Bullet</damageDef><damageAmountBase>1</damageAmountBase><speed>80</speed></projectile>
+  </ThingDef>
+</Defs>

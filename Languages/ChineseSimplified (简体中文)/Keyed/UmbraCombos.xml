@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PM.Combo.Slot>连招槽位 {0}</PM.Combo.Slot>
-  <PM.Combo.GizmoDesc>左键选定目标，自动执行一整套连招。右键配置招式顺序。目标死亡后继续攻击其最后位置；条件不足时中断。空槽左键也可配置。</PM.Combo.GizmoDesc>
+  <PM.Combo.GizmoDesc>左键选定目标，自动执行连招；右键配置顺序和循环。单次连招在目标死亡后继续攻击其最后位置；循环和裂空审判在目标失效时停止。条件不足时中断。空槽左键也可配置。</PM.Combo.GizmoDesc>
+  <PM.Combo.Judgment>完美裂空审判</PM.Combo.Judgment>
+  <PM.Combo.Evade>翻滚／瞬步</PM.Combo.Evade>
+  <PM.Combo.Loop>循环执行（目标失效或收到新指令时停止）</PM.Combo.Loop>
+  <PM.Combo.LoopHint>裂空审判起手会先自动收刀。每个步骤执行一次裂空审判；赤刃下添加会自动插入三个独立步骤。可配置：裂空审判 × 3 → 翻滚／瞬步，勾选循环后重复执行。单组三次，闪避重置后重新开放星芒窗口。翻滚／瞬步朝目标方向移动。</PM.Combo.LoopHint>
+  <PM.Combo.InvalidLoop>末招无法衔接下一轮。裂空审判单组三次，请加入翻滚／瞬步重置；也请检查循环中的刃色和练气变化。</PM.Combo.InvalidLoop>
   <PM.Combo.CounterIai>居合拔刀气刃斩（等待反击）</PM.Combo.CounterIai>
   <PM.Combo.ReleaseRadiant>结束光芒纳刀 → 无双终结连段</PM.Combo.ReleaseRadiant>
   <PM.Combo.Empty>请先配置这个连招槽位。</PM.Combo.Empty>

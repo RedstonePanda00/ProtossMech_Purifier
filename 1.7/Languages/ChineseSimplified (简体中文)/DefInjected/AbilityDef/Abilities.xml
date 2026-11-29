@@ -39,12 +39,12 @@
   <!-- EN: Guardian Shield -->
   <PM_GuardianShield.label>守护者之盾</PM_GuardianShield.label>
   <!-- EN: activate shield generator, which can block projectile. -->
-  <PM_GuardianShield.description>消耗40%电量，展开持续15秒的护盾穹顶。飞入的敌方投射物速度降至25%，伤害降至50%，在场内累计停留1秒后坠地销毁。</PM_GuardianShield.description>
+  <PM_GuardianShield.description>消耗40%电量，展开持续15秒的护盾穹顶。场内友军受到的伤害降低50%。飞入的敌方投射物速度降至25%，在场内累计停留1秒后坠地销毁。</PM_GuardianShield.description>
   
   <!-- EN: Phase mode -->
   <PM_PhaseMode.label>相位形态</PM_PhaseMode.label>
   <!-- EN: Enter phase mode. While phased, this unit cannot move but projects a stronger shield field. -->
-  <PM_PhaseMode.description>进入相位形态后无法移动，展开大范围护盾穹顶，并自动释放时空光束。飞入的敌方投射物速度降至25%，伤害降至50%，在场内累计停留1秒后坠地销毁。电量耗尽时退出相位形态。</PM_PhaseMode.description>
+  <PM_PhaseMode.description>进入相位形态后无法移动，展开大范围护盾穹顶，并自动释放时空光束。场内友军受到的伤害降低50%。飞入的敌方投射物速度降至25%，在场内累计停留1秒后坠地销毁。电量耗尽时退出相位形态。</PM_PhaseMode.description>
 
   <!-- EN: target lock -->
   <PM_HavocTargetLock.label>目标锁定</PM_HavocTargetLock.label>

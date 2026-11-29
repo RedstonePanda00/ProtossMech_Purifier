@@ -9,6 +9,12 @@ Feel free to download and play, but **please do not upload to the Steam Workshop
 **Requirement:**
 This mod requires [PandaLib](https://github.com/RedstonePanda00/PandaLib).
 
+Builds require .NET SDK 10 or later and use SDK framework reference assemblies.
+Do not reference the game's `System*.dll` or `System.Private.CoreLib.dll`; public
+mod types must remain consumable by ordinary `net10.0` projects. Game/engine and
+Harmony references keep Copy Local disabled. ProtossMech, GunSmithFramework and
+the CE adapter share this configuration.
+
 Future development targets RimWorld 1.7 only. Open the projects in `Source/1.7`
 directly in Rider, or build from the repository root:
 
@@ -20,17 +26,15 @@ dotnet build Source/1.7/GunSmithFramework.CE/GunSmithFramework.CE.csproj
 Both projects build their `GunSmithFramework` dependency automatically. Outputs go
 to `1.7/Assemblies` and `1.7/CE/Assemblies`; the installed RimWorld 1.7 directory
 can be overridden with `-p:RimWorldDir="path"`.
-The 1.6 release is frozen; its projects remain in `Source/ProtossMech` for reference.
+The 1.6 release is frozen; its distribution files remain in `1.6`.
 Shared Textures, Sounds and Languages remain at the mod root.
 Third-party 1.7 compatibility packs are deferred.
 
-Authoring projects, migration documentation and test output are stored in the sibling
-`ProtossMechCore-LatestBackup/Migration17-20261013` directory. Shader export reads
-its `Authoring/UnityExport` project; build intermediates and isolated test saves go
-to its `artifacts` directory. See `Docs/Compatibility/RimWorld17Migration.md` there
-for migration details and verification scope.
+Builds generate their intermediate files under `artifacts/Build/`.
+The Judgment Cut End shader definitions are in `1.7/Defs/ShaderDefs/JudgmentEnd.xml`
+and reference the GLSL files in `1.7/Shaders/`.
 
-The former `Tools` directory is archived in
-`ProtossMechCore-LatestBackup/ToolsCleanup-20261018-114325/Tools`.
-These historical scripts are not required for normal builds and retain their
-original migration-era paths; review them before reuse.
+For each 1.7 mod release, increase the numeric `modVersion` in `About/About.xml`
+and update `Keyed/ReleaseNotes.xml` in both 1.7 languages. The first launch
+records the installed version. Later upgrades show the latest notes once at the
+main menu for that local settings profile.

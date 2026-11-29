@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PM.Focus.Exit>退出</PM.Focus.Exit>
+  <PM.Focus.CurrentMove>当前招式</PM.Focus.CurrentMove>
+  <PM.Focus.NoFollowup>等待衔接时机</PM.Focus.NoFollowup>
+  <PM.Focus.Hold>长按 {0}</PM.Focus.Hold>
+  <PM.Focus.Release>松开 {0}</PM.Focus.Release>
+  <PM.Focus.Health>血量</PM.Focus.Health>
+  <PM.Focus.Shield>护盾</PM.Focus.Shield>
+  <PM.Focus.Sharpness>锋利度</PM.Focus.Sharpness>
+  <PM.Focus.Cooldown>集中模式正在恢复，还需 {0}。</PM.Focus.Cooldown>
+  <PM.Focus.Recover>为 {0} 选择返场位置</PM.Focus.Recover>
+  <PM.Focus.RecoveryBlocked>{0}：原角色状态异常</PM.Focus.RecoveryBlocked>
+  <PM.Focus.ReturnUnavailable>无法在此返场，请选择当前地图上的空地。</PM.Focus.ReturnUnavailable>
+</LanguageData>
