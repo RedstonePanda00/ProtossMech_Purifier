@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PM_ReleaseNotes_Title>Protoss Mech: WildHunt — {0}</PM_ReleaseNotes_Title>
-  <PM_ReleaseNotes_Body>• In Focus Mode, any part of Umbra or her katana hidden behind a foreground model now appears as a gray silhouette.\n• Fixed a hyperspace storage cabinet bug that caused an error when unloading a shuttle.</PM_ReleaseNotes_Body>
+  <PM_ReleaseNotes_Body>• Player-owned PM mechs can lead and reform caravans without an overseer.\n• An operational PM mech aboard a player shuttle can serve as its pilot.\n• Temporary maps stay open while a living player-owned PM mech is present, even if the mech is downed.\n• Fixed newborns failing to generate because they were required to meet the phase-smith's adult skill requirements. Children born to a phase-smith now use the standard colonist pawn kind.\n• Removed Umbra's global patch for tracking damage from health conditions. In automatic mode, this damage can now trigger a counter during a counter window.</PM_ReleaseNotes_Body>
 </LanguageData>

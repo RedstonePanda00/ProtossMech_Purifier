@@ -12,4 +12,5 @@
   <PM.Focus.Recover>为 {0} 选择返场位置</PM.Focus.Recover>
   <PM.Focus.RecoveryBlocked>{0}：原角色状态异常</PM.Focus.RecoveryBlocked>
   <PM.Focus.ReturnUnavailable>无法在此返场，请选择当前地图上的空地。</PM.Focus.ReturnUnavailable>
+  <PM.Focus.MapRetentionUnavailable>维持临时地图的补丁加载失败，渊影无法在此进入集中模式。</PM.Focus.MapRetentionUnavailable>
 </LanguageData>

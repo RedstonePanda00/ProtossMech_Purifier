@@ -9,6 +9,7 @@
   <BackstoryDef>
     <defName>PM_UmbraAdulthood</defName><title>Star Devourer Umbra</title><titleShort>Umbra</titleShort><slot>Adulthood</slot>
     <baseDesc>{PAWN_nameDef} emerged from a rigorous selection process to become an Umbra.</baseDesc>
+    <bodyTypeGlobal>Male</bodyTypeGlobal>
     <spawnCategories><li>PM_UmbraOnly</li></spawnCategories><requiresSpawnCategory>true</requiresSpawnCategory>
     <skillGains><Crafting>4</Crafting><Medicine>2</Medicine><Social>2</Social></skillGains>
   </BackstoryDef>
